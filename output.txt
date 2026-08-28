@@ -1,0 +1,3 @@
+            <div class="card" data-c="cyan" data-cat="agents" data-search="gbrain agent orchestration" onclick="window.open('https://github.com/garrytan/gbrain','_blank')">
+                <div class="card-header"><div class="card-icon">🤖</div><div><div class="card-title">gbrain</div><div class="card-category">Agent Engine</div></div></div>
+                <div class="card-meta"><span class="card-tag">Python</span><span class="card-tag">Agents</span><a class="card-link" href="tools/gbrain/" target="_blank" onclick="event.stopPropagation()">Open →</a></div>

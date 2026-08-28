@@ -1,0 +1,44 @@
+[
+  {
+    "tool_name": "INEC Portal",
+    "success": true,
+    "stdout": "Logged in as alawalmuazu@gmail.com",
+    "stderr": ""
+  },
+  {
+    "tool_name": "INEC Portal",
+    "success": true,
+    "stdout": "{\n  \"_id\": \"6a5febb0ebf2636d69ebff07\",\n  \"firstName\": \"ali\",\n  \"lastName\": \"muazu\",\n  \"otherNames\": \"lawal muazu\",\n  \"gender\": \"male\",\n  \"email\": \"alawalmuazu@gmail.com\",\n  \"phoneNumber\": \"08166795774\",\n  \"nin\": \"11596281680\",\n  \"stateId\": 20,\n  \"stateOfResidenceId\": 20,\n  \"stateOfResidenceZoneId\": 3,\n  \"localGovernment\": \"kumbotso\",\n  \"zoneId\": 3,\n  \"emailVerified\": false,\n  \"accountCompleted\": false,\n  \"applicationSubmitted\": false,\n  \"role\": \"candidate\",\n  \"vacancyStatus\": \"pending\",\n  \"hasReviewedDocuments\": false,\n  \"hasSubmittedApplication\": false,\n  \"submittedFinalApplication\": false,\n  \"createdAt\": \"2026-07-21T21:59:12.050Z\",\n  \"updatedAt\": \"2026-07-21T21:59:12.050Z\",\n  \"__v\": 0\n}",
+    "stderr": ""
+  },
+  {
+    "tool_name": "INEC Portal",
+    "success": true,
+    "stdout": "{\n  \"progress\": 7.142857142857143\n}",
+    "stderr": ""
+  },
+  {
+    "tool_name": "INEC Portal",
+    "success": true,
+    "stdout": "{\n  \"accountStatus\": \"completed\",\n  \"documentStatus\": \"current\",\n  \"reviewStatus\": \"locked\"\n}",
+    "stderr": ""
+  },
+  {
+    "tool_name": "INEC Portal",
+    "success": true,
+    "stdout": "{\n  \"vacancyStatus\": \"pending\"\n}",
+    "stderr": ""
+  },
+  {
+    "tool_name": "INEC Portal",
+    "success": true,
+    "stdout": "{\n  \"hasSubmittedApplication\": false,\n  \"hasSubmittedDocuments\": false\n}",
+    "stderr": ""
+  },
+  {
+    "tool_name": "INEC Portal",
+    "success": true,
+    "stdout": "No document upload requested",
+    "stderr": ""
+  }
+]

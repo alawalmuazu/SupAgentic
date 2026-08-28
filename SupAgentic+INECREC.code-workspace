@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../INECREC"
+		}
+	],
+	"settings": {
+		"powershell.cwd": "INECREC"
+	}
+}
