@@ -121,6 +121,9 @@
 ### 🔒 Security & Pentesting
 | # | Tool | Directory | Description |
 |---|------|-----------|-------------|
+| — | **WorldMonitor** | [`manniru/worldmonitor`](https://github.com/manniru/worldmonitor) | Real-time global intelligence dashboard & geopolitical tracking |
+| — | **Ground Station** | [`manniru/ground-station`](https://github.com/manniru/ground-station) | Satellite tracking & telemetry monitoring suite |
+| — | **PHPNuxBill** | [`hotspotbilling/phpnuxbill`](https://github.com/hotspotbilling/phpnuxbill) | MikroTik billing & ISP voucher management |
 | 37 | **Nuclei** | `tools/nuclei/` | Template-based vulnerability scanner (23k ⭐) |
 | 38 | **Caido** | `tools/caido/` | Lightweight Burp Suite alternative |
 
