@@ -50,6 +50,7 @@
 | 16 | **Cursor Rules** | `tools/cursor-rules/` | Community-curated .cursorrules library for AI IDEs (10k ⭐) |
 | 17 | **SWE-Agent** | `tools/swe-agent/` | Princeton's autonomous software engineer (18k ⭐) |
 | 18 | **Bolt.new** | `tools/bolt-new/` | AI full-stack web app builder by StackBlitz (28k ⭐) |
+| 19 | **Screenshot to Code** | [`abi/screenshot-to-code`](https://github.com/abi/screenshot-to-code) | Drop in a screenshot & convert it into clean HTML/Tailwind/React code (66k ⭐) |
 
 ### 📚 RAG & Retrieval
 | # | Tool | Directory | Description |
