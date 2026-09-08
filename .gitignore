@@ -69,7 +69,6 @@ github-url-swap-cheatsheet.pdf
 health.ps1
 hidden_architecture_brief.md
 IMPORTANT.txt
-index.html
 index.html.bak
 inec-get-id_results.json
 inec_client.py
@@ -112,7 +111,6 @@ supagentic_phantom_daemon.py
 supagentic_sentinel.py
 supagentic_ui.py
 threat_monitor_backend.py
-tool_urls_mapping.json
 update_index.py
 update_similar_index.py
 veripay_api_token_audit.py

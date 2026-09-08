@@ -119,6 +119,7 @@
 |---|------|-----------|-------------|
 | 35 | **PandasAI** | `tools/pandas-ai/` | Chat with databases/DataFrames in natural language (15k ⭐) |
 | 36 | **Dataherald** | `tools/dataherald/` | Enterprise NL-to-SQL engine |
+| — | **Keyword Pro** | [`AgriciDaniel/keywordpro`](https://github.com/AgriciDaniel/keywordpro) | Local-first keyword research console with guided reports & DataForSEO integration |
 
 ### 🔒 Security & Pentesting
 | # | Tool | Directory | Description |
